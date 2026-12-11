@@ -1,0 +1,23 @@
+# Secrets & SSH keys (NEVER commit these)
+*.pem
+*.key
+.env
+.env.*
+
+# Terraform state & local overrides
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
