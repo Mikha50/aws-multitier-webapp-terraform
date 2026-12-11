@@ -1,0 +1,7 @@
+aws_region         = "eu-central-1"
+project_name       = "vprofile"
+key_name           = "my-laptop-key"
+instance_type      = "t3.micro"
+private_zone_name  = "vprofile.mikha"
+ssh_cidr           = "0.0.0.0/0" # Replace with <your-public-ip>/32
+create_nat_gateway = true
